@@ -1,23 +1,48 @@
-# Skull Hunter
+# Skull Hunters
 
-Skull Hunter é um jogo 2D desenvolvido em C++ utilizando a biblioteca Allegro 5 como projeto acadêmico para a disciplina de Computação Gráfica. O objetivo principal do projeto é demonstrar a implementação de conceitos fundamentais de programação de jogos, incluindo renderização por tiles, múltiplas camadas de mapa, detecção de colisões, sistema de iluminação dinâmica e organização orientada a objetos.
+Skull Hunters é um jogo 2D desenvolvido em C++ utilizando a biblioteca Allegro 5 como projeto acadêmico para a disciplina de Computação Gráfica. O objetivo principal do projeto é demonstrar a implementação de conceitos fundamentais de programação de jogos, incluindo renderização por tiles, múltiplas camadas de mapa, detecção de colisões, sistema de iluminação dinâmica e organização orientada a objetos.
 
 O projeto possui finalidade exclusivamente educacional, não sendo destinado ao desenvolvimento comercial. Seu foco está na experimentação de técnicas comuns em motores de jogos 2D utilizando apenas C++ e Allegro, sem o auxílio de engines como Unity, Godot ou Unreal.
 
+
 ## Funcionalidades
+- 🎮 Jogo cooperativo para dois jogadores
+- 🔥 Sistema de iluminação dinâmica
+- 💀 Sistema de Coleta de Itens
+- 🎒 Inventário Visual
+- 👻 Patrulhamento, perseguição e desvio de obstáculos.
+- 🚪 Portal de Saída desbloqueado após coletar todas as caveiras.
+- 🗺️ Mapas editáveis no Tiled
+- 🧩 Arquitetura orientada a objetos
 
-O jogo implementa os seguintes recursos:
 
-Renderização baseada em Tilemaps.
-Mapas organizados em múltiplas camadas independentes.
-Sistema de colisão por hitbox.
-Sistema de coleta de itens.
-Inventário visual.
-Dois personagens jogáveis simultaneamente.
-Sistema de iluminação dinâmica.
-Portal de saída desbloqueado após coletar todas as relíquias.
-Patrulhamento, perseguição e desvio de obstáculos.
-Estrutura orientada a objetos em C++.
+# 🎥 Gameplay
+
+## Captura do Personagem 2
+
+<p align="center">
+  <img src="assets/gifs/g1.gif" width="700">
+</p>
+
+
+### Sistema de perseguição 
+
+<p align="center">
+  <img src="assets/gifs/g2.gif" width="700">
+</p>
+
+### Captura do Personagem 1 e coleta de item
+
+<p align="center">
+  <img src="assets/gifs/g3.gif" width="700">
+</p>
+
+
+### Saida Portal
+
+<p align="center">
+  <img src="assets/gifs/g4.gif" width="700">
+</p>
 
 
 # História e Objetivo do jogo
@@ -154,7 +179,7 @@ Allegro 5
 
 O executável também depende das DLLs da biblioteca Allegro presentes na pasta do projeto.
 
-**Importante:** diferentes instalações da Allegro podem utilizar versões distintas da biblioteca dinâmica **allegro_monolith-5.2.dll**. Caso o executável não seja iniciado em outro computador, pode ser necessário substituir essa DLL pela versão correspondente à instalação local da Allegro utilizada na compilação.
+**Importante:** diferentes instalações da Allegro podem utilizar versões distintas da biblioteca dinâmica **allegro_monolith-5.2.dll**. Caso o executável não seja iniciado, pode ser necessário substituir essa DLL pela versão correspondente à instalação local da Allegro utilizada na compilação.
 
 
 # Objetivos educacionais
@@ -167,4 +192,8 @@ Estruturas de dados;
 Renderização utilizando Tilemaps;
 Detecção de colisões;
 Organização modular de projetos em C++;
-Utilização da biblioteca Allegro 5.Jogador 1
+Utilização da biblioteca Allegro 5.
+
+# Licença
+
+Este projeto possui finalidade exclusivamente educacional e é disponibilizado sob a licença MIT.
